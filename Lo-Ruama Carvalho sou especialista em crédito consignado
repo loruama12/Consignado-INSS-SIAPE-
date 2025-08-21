@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulação Consignado INSS/SIAPE</title>
+    <!-- Font Awesome para ícones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; line-height: 1.6; background-color: #f5f5f5; }
+        header, footer { background-color: #333; color: white; text-align: center; padding: 20px 0; }
+        main { padding: 20px; max-width: 800px; margin: auto; background-color: white; }
+        h1, h2, h3 { color: #333; }
+        .botao-whatsapp { display: inline-block; background-color: #25D366; color: white; padding: 12px 25px; border-radius: 8px; font-weight: bold; text-decoration: none; margin: 10px 5px; }
+        .botao-whatsapp:hover { background-color: #128C7E; }
+        .botao-instagram { display: inline-block; background-color: #E1306C; color: white; padding: 10px 20px; border-radius: 8px; font-weight: bold; text-decoration: none; margin: 10px 5px; }
+        .botao-instagram:hover { background-color: #C13584; }
+        .botao-documentacao { display: inline-block; background-color: #555; color: white; padding: 10px 20px; border-radius: 8px; font-weight: bold; text-decoration: none; margin: 10px 5px; }
+        .botao-documentacao:hover { background-color: #333; }
+    </style>
+</head>
+<body>
+<header>
+    <h1>Simulação Consignado INSS/SIAPE</h1>
+    <a href="https://wa.me/5511999999999?text=Olá,%20eu%20tenho%20interesse%20e%20gostaria%20de%20fazer%20uma%20simulação%20agora." target="_blank" class="botao-whatsapp"><i class="fab fa-whatsapp"></i> Simular pelo WhatsApp</a>
+    <a href="https://instagram.com/loruamacarvalho02" target="_blank" class="botao-instagram"><i class="fab fa-instagram"></i> @loruamacarvalho02</a>
+</header>
+<main>
+    <h2>Como Funciona a Simulação</h2>
+    <p>Para fazer uma simulação rapidamente, nos informe se é <strong>SIAPE</strong> ou <strong>INSS</strong> e seu <strong>CPF</strong>.</p>
+    <a href="https://wa.me/5511999999999?text=Olá,%20eu%20tenho%20interesse%20e%20gostaria%20de%20fazer%20uma%20simulação%20agora." target="_blank" class="botao-whatsapp"><i class="fab fa-whatsapp"></i> Falar pelo WhatsApp</a>
+    <h2>Documentações Necessárias</h2>
+    <p>Para acessar todas as documentações, clique no botão abaixo:</p>
+    <a href="documentacoes.html" class="botao-documentacao">Documentações Necessárias</a>
+</main>
+<footer>
+    <p>&copy; 2025 - Simulação Consignado</p>
+    <a href="https://wa.me/5511999999999?text=Olá,%20eu%20tenho%20interesse%20e%20gostaria%20de%20fazer%20uma%20simulação%20agora." target="_blank" class="botao-whatsapp"><i class="fab fa-whatsapp"></i> Simular pelo WhatsApp</a>
+</footer>
+</body>
+</html>
